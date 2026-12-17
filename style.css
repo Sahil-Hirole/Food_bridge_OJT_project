@@ -1,337 +1,143 @@
-/* FoodBridge - stylesheet for the full website */
-
-/* ---------- basic settings ---------- */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+/* FoodBridge CSS */
 
 body {
-  font-family: Arial, sans-serif;
-  font-size: 16px;
-  line-height: 1.6;
-  color: #333333;
-  background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    background-color: #f2f2f2;
+    color: #333333;
+    margin: 0;
 }
 
-h1, h2, h3 {
-  color: #2e7d32;
-  margin-bottom: 10px;
+/* Navigation */
+.navbar {
+    background-color: #2e7d32;
+    padding: 15px;
+    text-align: center;
+}
+
+.navbar h2 {
+    color: white;
+}
+
+.navbar a {
+    color: white;
+    margin: 8px;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    color: yellow;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #cccccc;
+}
+
+/* Headings */
+h1 {
+    color: #2e7d32;
+    font-size: 36px;
+    text-align: center;
 }
 
 h2 {
-  margin-top: 25px;
+    color: #2e7d32;
 }
 
-/* smooth scrolling when we click a menu link */
-html {
-  scroll-behavior: smooth;
+h3 {
+    color: #388e3c;
 }
 
-/* every section of the page */
-section {
-  padding: 40px 0;
-  scroll-margin-top: 70px;
+/* Cards */
+.card {
+    display: inline-block;
+    width: 40%;
+    background-color: #f9fff9;
+    border: 1px solid #999999;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 10px;
+    vertical-align: top;
 }
 
-.grey-section {
-  background-color: #ffffff;
+/* Buttons */
+.button, button {
+    background-color: #2e7d32;
+    color: white;
+    padding: 10px 15px;
+    border: 1px solid #2e7d32;
+    border-radius: 5px;
+    text-decoration: none;
+    margin: 5px;
 }
 
-.section-title {
-  text-align: center;
-  font-size: 32px;
-  margin-bottom: 20px;
+.button:hover, button:hover {
+    background-color: #1b5e20;
 }
 
-p {
-  margin-bottom: 12px;
+/* Forms */
+form {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border: 1px solid #cccccc;
+    width: 80%;
 }
 
-a {
-  color: #2e7d32;
+label {
+    display: block;
+    margin-top: 10px;
 }
 
-ul, ol {
-  margin-left: 25px;
-  margin-bottom: 15px;
+input, select, textarea {
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #999999;
 }
 
-/* ---------- navigation bar ---------- */
-.navbar {
-  position: sticky;   /* menu stays at the top while scrolling */
-  top: 0;
-  z-index: 10;
-  background-color: #2e7d32;
-  padding: 15px 20px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
+/* Lists */
+li {
+    margin: 8px;
 }
 
-.navbar .logo {
-  color: white;
-  font-size: 26px;
-  font-weight: bold;
-  text-decoration: none;
-}
-
-.navbar ul {
-  list-style: none;
-  margin: 0;
-  display: flex;
-  flex-wrap: wrap;
-}
-
-.navbar li {
-  margin-left: 18px;
-}
-
-.navbar li a {
-  color: white;
-  text-decoration: none;
-}
-
-.navbar li a:hover {
-  text-decoration: underline;
-  color: #ffe082;
-}
-
-/* ---------- main banner on home page ---------- */
-.banner {
-  background-color: #66bb6a;
-  color: white;
-  text-align: center;
-  padding: 60px 20px;
-}
-
-.banner h1 {
-  color: white;
-  font-size: 44px;
-}
-
-.banner p {
-  font-size: 20px;
-  margin-bottom: 20px;
-}
-
-/* ---------- page container ---------- */
-.container {
-  width: 90%;
-  max-width: 900px;
-  margin: 30px auto;
-}
-
-/* ---------- buttons ---------- */
-.button {
-  display: inline-block;
-  background-color: #2e7d32;
-  color: white;
-  padding: 10px 22px;
-  border: none;
-  border-radius: 5px;
-  font-size: 16px;
-  text-decoration: none;
-  cursor: pointer;
-  margin-top: 10px;
-}
-
-.button:hover {
-  background-color: #1b5e20;
-}
-
-.button-light {
-  background-color: white;
-  color: #2e7d32;
-}
-
-.button-light:hover {
-  background-color: #e8f5e9;
-}
-
-/* ---------- boxes and cards ---------- */
-.row {
-  display: flex;
-  flex-wrap: wrap;
-}
-
-.box {
-  background-color: white;
-  border: 1px solid #cccccc;
-  border-radius: 8px;
-  padding: 20px;
-  margin: 10px;
-  flex: 1;
-  min-width: 220px;
-}
-
-.food-card {
-  background-color: white;
-  border: 1px solid #cccccc;
-  border-top: 5px solid #2e7d32;
-  border-radius: 8px;
-  padding: 20px;
-  margin: 10px;
-  width: calc(50% - 20px);   /* two cards in one row */
-}
-
-.steps li {
-  margin-bottom: 8px;
-}
-
-/* ---------- images ---------- */
-.picture svg {
-  width: 100%;
-  height: auto;
-  display: block;
-  border-radius: 6px;
-  margin-bottom: 12px;
-}
-
-.banner-image {
-  width: 100%;
-  max-width: 400px;
-  margin: 25px auto 0 auto;
-}
-
-.banner-image svg {
-  width: 100%;
-  height: auto;
-  display: block;
-  border-radius: 10px;
-}
-
-/* ---------- note box ---------- */
-.note {
-  background-color: #fff8e1;
-  border-left: 5px solid #ef6c00;
-  padding: 10px 15px;
-  margin: 20px 0;
-}
-
-/* ---------- forms ---------- */
-.form-box {
-  background-color: white;
-  border: 1px solid #cccccc;
-  border-radius: 8px;
-  padding: 25px;
-  margin-top: 20px;
-}
-
-.form-box label {
-  display: block;
-  font-weight: bold;
-  margin-top: 15px;
-  margin-bottom: 5px;
-}
-
-.form-box input[type="text"],
-.form-box input[type="tel"],
-.form-box input[type="email"],
-.form-box input[type="password"],
-.form-box input[type="number"],
-.form-box input[type="datetime-local"],
-.form-box input[type="time"],
-.form-box select,
-.form-box textarea {
-  width: 100%;
-  padding: 10px;
-  border: 1px solid #999999;
-  border-radius: 4px;
-  font-size: 16px;
-}
-
-.form-box input[type="radio"] {
-  margin-left: 5px;
-  margin-right: 5px;
-}
-
-/* ---------- table ---------- */
+/* Tables */
 table {
-  width: 100%;
-  border-collapse: collapse;
-  background-color: white;
-  margin: 15px 0;
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
 }
 
 th, td {
-  border: 1px solid #cccccc;
-  padding: 10px;
-  text-align: left;
+    border: 1px solid #999999;
+    padding: 10px;
+    text-align: left;
 }
 
 th {
-  background-color: #2e7d32;
-  color: white;
+    background-color: #2e7d32;
+    color: white;
 }
 
-/* ---------- status labels ---------- */
-.status {
-  display: inline-block;
-  padding: 3px 12px;
-  border-radius: 12px;
-  color: white;
-  font-size: 14px;
-  margin: 3px;
+/* Note */
+.note {
+    background-color: #fff8dc;
+    padding: 10px;
+    border: 1px solid #e0c878;
 }
 
-.listed    { background-color: #607d8b; }
-.requested { background-color: #ef6c00; }
-.approved  { background-color: #1976d2; }
-.collected { background-color: #7cb342; }
-.delivered { background-color: #2e7d32; }
-.expired   { background-color: #c62828; }
-
-/* ---------- footer ---------- */
+/* Footer */
 .footer {
-  background-color: #263238;
-  color: white;
-  text-align: center;
-  padding: 20px;
-  margin-top: 40px;
+    background-color: #263238;
+    color: white;
+    text-align: center;
+    padding: 15px;
 }
 
-.footer p {
-  margin-bottom: 4px;
-}
-
-/* ---------- for small screens (mobile) ---------- */
-@media (max-width: 600px) {
-  .navbar {
-    flex-direction: column;
-    position: static;   /* menu is too big to stay fixed on a phone */
-  }
-
-  .navbar ul {
-    justify-content: center;
-    margin-top: 10px;
-  }
-
-  .navbar li {
-    margin: 5px 9px;
-  }
-
-  .banner h1 {
-    font-size: 32px;
-  }
-
-  .food-card {
-    width: 100%;   /* one card in one row on mobile */
-  }
-
-  /* smaller table so that it fits in the phone screen */
-  table {
-    font-size: 13px;
-  }
-
-  th, td {
-    padding: 5px;
-  }
-
-  .status {
-    font-size: 11px;
-    padding: 2px 6px;
-  }
+.footer a {
+    color: white;
 }
