@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodBridge - Food Waste and Donation Management System</title>
+
+  <!-- CSS file of the whole website -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAVIGATION BAR (Suraj) ============ -->
+  <div class="navbar">
+    <a class="logo" href="#home">FoodBridge</a>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#donor">Donor Register</a></li>
+      <li><a href="#donate">Donate Food</a></li>
+      <li><a href="#ngo">NGO Register</a></li>
+      <li><a href="#surplus">Surplus Food</a></li>
+      <li><a href="#pickup">Pickup Request</a></li>
+      <li><a href="#tracking">Tracking</a></li>
+      <li><a href="#safety">Food Safety</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ============ HOME SECTION (Suraj) ============ -->
+  <section id="home" style="padding:0;">
+    <div class="banner">
+      <h1>FoodBridge</h1>
+      <p>Connecting people who have extra food with NGOs who can give it to those in need.</p>
+      <a class="button" href="#donate">Donate Food</a>
+      <a class="button button-light" href="#surplus">See Available Food</a>
+      <div class="banner-image">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+        <rect width="400" height="220" rx="14" fill="#e8f5e9"/>
+        <circle cx="200" cy="120" r="85" fill="#ffffff" stroke="#2e7d32" stroke-width="6"/>
+        <circle cx="200" cy="120" r="62" fill="#c8e6c9"/>
+        <path d="M200 160 C150 125 160 85 185 85 C195 85 200 93 200 98 C200 93 205 85 215 85 C240 85 250 125 200 160 Z" fill="#e53935"/>
+        <circle cx="70" cy="60" r="22" fill="#ef6c00"/><circle cx="70" cy="60" r="10" fill="#ffb74d"/>
+        <circle cx="335" cy="70" r="18" fill="#7cb342"/><circle cx="335" cy="70" r="8" fill="#c5e1a5"/>
+        <path d="M60 175 q15 -30 30 0 q-15 15 -30 0Z" fill="#66bb6a"/>
+        <path d="M320 170 q15 -30 30 0 q-15 15 -30 0Z" fill="#66bb6a"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="container">
+      <h2>The Problem</h2>
+      <p>
+        Restaurants, hotels, hostels, canteens and function halls sometimes have food left over.
+        This food can get wasted when donors do not know which NGO to contact, and NGOs do not
+        know where extra food is available. Food safety and pickup time are also important.
+      </p>
+      <p>
+        FoodBridge is our idea of a simple website where donors can post food details and
+        NGOs can request a pickup.
+      </p>
+
+      <h2>Who Can Use FoodBridge?</h2>
+      <div class="row">
+        <div class="box">
+          <div class="picture">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+        <rect width="400" height="250" rx="12" fill="#fff3e0"/>
+        <rect x="110" y="95" width="180" height="110" fill="#ffffff" stroke="#ef6c00" stroke-width="5"/>
+        <polygon points="95,95 200,40 305,95" fill="#ef6c00"/>
+        <rect x="180" y="145" width="40" height="60" fill="#8d6e63"/>
+        <rect x="127" y="115" width="38" height="32" fill="#ffe0b2" stroke="#ef6c00" stroke-width="3"/>
+        <rect x="235" y="115" width="38" height="32" fill="#ffe0b2" stroke="#ef6c00" stroke-width="3"/>
+        <circle cx="200" cy="72" r="11" fill="#ffffff"/>
+        <rect x="60" y="205" width="280" height="8" rx="4" fill="#bcaaa4"/>
+        </svg>
+          </div>
+          <h3>Food Donors</h3>
+          <p>Restaurants, hotels, hostels, canteens and event organisers can register and add details of extra food.</p>
+          <a href="#donor">Donor Registration</a>
+        </div>
+        <div class="box">
+          <div class="picture">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+        <rect width="400" height="250" rx="12" fill="#e3f2fd"/>
+        <circle cx="130" cy="95" r="26" fill="#ffcc80"/><rect x="100" y="125" width="60" height="75" rx="26" fill="#1976d2"/>
+        <circle cx="270" cy="95" r="26" fill="#ffcc80"/><rect x="240" y="125" width="60" height="75" rx="26" fill="#43a047"/>
+        <circle cx="200" cy="110" r="22" fill="#ffcc80"/><rect x="172" y="137" width="56" height="65" rx="24" fill="#ef6c00"/>
+        <path d="M200 70 C170 48 175 28 190 28 C196 28 200 33 200 36 C200 33 204 28 210 28 C225 28 230 48 200 70 Z" fill="#e53935"/>
+        </svg>
+          </div>
+          <h3>NGOs</h3>
+          <p>NGOs can register, see the available food and send a pickup request.</p>
+          <a href="#ngo">NGO Registration</a>
+        </div>
+        <div class="box">
+          <div class="picture">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+        <rect width="400" height="250" rx="12" fill="#f1f8e9"/>
+        <line x1="60" y1="125" x2="340" y2="125" stroke="#9ccc65" stroke-width="8"/>
+        <circle cx="60" cy="125" r="22" fill="#607d8b"/>
+        <circle cx="150" cy="125" r="22" fill="#ef6c00"/>
+        <circle cx="240" cy="125" r="22" fill="#1976d2"/>
+        <circle cx="340" cy="125" r="22" fill="#2e7d32"/>
+        <path d="M328 125 l9 9 l17 -18" stroke="#ffffff" stroke-width="5" fill="none"/>
+        <rect x="45" y="175" width="30" height="8" rx="4" fill="#b0bec5"/>
+        <rect x="135" y="175" width="30" height="8" rx="4" fill="#b0bec5"/>
+        <rect x="225" y="175" width="30" height="8" rx="4" fill="#b0bec5"/>
+        <rect x="325" y="175" width="30" height="8" rx="4" fill="#b0bec5"/>
+        </svg>
+          </div>
+          <h3>Tracking</h3>
+          <p>The status of each donation can be seen on the tracking page.</p>
+          <a href="#tracking">Donation Tracking</a>
+        </div>
+      </div>
+
+      <h2>How It Works</h2>
+      <ol class="steps">
+        <li>A donor has extra food and fills the donation form.</li>
+        <li>The food details are shown to registered NGOs.</li>
+        <li>An NGO checks the details and sends a pickup request.</li>
+        <li>The donor approves the request.</li>
+        <li>The NGO collects the food before the pickup deadline.</li>
+        <li>The donation status is updated to Collected and Delivered.</li>
+      </ol>
+
+      <p class="note">
+        Note: This is a front-end prototype made with only HTML and CSS.
+        It cannot save data or send real requests. A database and backend
+        would be needed for that in the future.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT SECTION (Whole team) ============ -->
+  <section id="about" class="grey-section">
+    <div class="container">
+      <h2 class="section-title">About Us</h2>
+      <p>
+        We are first-year B.Tech (CSE) students. FoodBridge is our OJT project. We chose the
+        problem of food waste and thought about how a simple website can connect people who
+        have extra food with NGOs who can distribute it.
+      </p>
+
+      <h2>Our Mission</h2>
+      <p>
+        Our mission is to show how food donors and NGOs could work together in a simple and safe way,
+        so that good food reaches people who need it.
+      </p>
+
+      <h2>Our Objectives</h2>
+      <ul>
+        <li>To understand the problem of food waste around us.</li>
+        <li>To design a website where donors and NGOs can connect.</li>
+        <li>To show food safety and pickup time clearly.</li>
+        <li>To learn HTML and CSS by building a real-life project.</li>
+      </ul>
+
+      <h2>Our Team</h2>
+      <table>
+        <tr>
+          <th>Name</th>
+          <th>Role</th>
+          <th>Section Made</th>
+        </tr>
+        <tr>
+          <td>Sahil</td>
+          <td>Team Leader</td>
+          <td>Pickup Request, Tracking</td>
+        </tr>
+        <tr>
+          <td>Suraj</td>
+          <td>Home Page and Navigation</td>
+          <td>Home, Navigation Bar</td>
+        </tr>
+        <tr>
+          <td>Lokesh</td>
+          <td>Surplus Food Listing</td>
+          <td>Surplus Food</td>
+        </tr>
+        <tr>
+          <td>Washim</td>
+          <td>NGO Registration</td>
+          <td>NGO Register</td>
+        </tr>
+        <tr>
+          <td>Sharique</td>
+          <td>Donor Registration and Donation Form</td>
+          <td>Donor Register, Donate Food</td>
+        </tr>
+      </table>
+
+      <h2>Technologies Used</h2>
+      <p>HTML and CSS only, written in VS Code.</p>
+    </div>
+  </section>
+
+  <!-- ============ DONOR REGISTRATION (Sharique) ============ -->
+  <section id="donor">
+    <div class="container">
+      <h2 class="section-title">Donor Registration</h2>
+      <p>Restaurants, hotels, hostels, canteens and event organisers can fill this form to register.</p>
+
+      <div class="form-box">
+        <form action="#donor" method="post">
+
+          <label for="donor-name">Name of Restaurant / Hostel / Organisation</label>
+          <input type="text" id="donor-name" name="donor-name" placeholder="Enter name" required>
+
+          <label for="donor-type">Type of Donor</label>
+          <select id="donor-type" name="donor-type">
+            <option>Restaurant</option>
+            <option>Hotel</option>
+            <option>College Hostel</option>
+            <option>Canteen</option>
+            <option>Event / Function Organiser</option>
+            <option>Catering Business</option>
+          </select>
+
+          <label for="contact-person">Contact Person</label>
+          <input type="text" id="contact-person" name="contact-person" required>
+
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="10 digit number" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+
+          <label for="address">Address</label>
+          <textarea id="address" name="address" rows="4" placeholder="Enter full address"></textarea>
+
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" required>
+
+          <button type="submit" class="button">Register</button>
+        </form>
+      </div>
+
+      <p class="note">
+        This form is only a design. The data is not saved and nobody can really log in.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ DONATE FOOD (Sharique) ============ -->
+  <section id="donate" class="grey-section">
+    <div class="container">
+      <h2 class="section-title">Food Donation Form</h2>
+      <p>Fill the details of the extra food. Please give correct timings so that the food stays safe.</p>
+
+      <div class="form-box">
+        <form action="#donate" method="post">
+
+          <label for="food-name">Food Name</label>
+          <input type="text" id="food-name" name="food-name" placeholder="Example: Vegetable Biryani" required>
+
+          <label for="category">Food Category</label>
+          <select id="category" name="category">
+            <option>Cooked Meal</option>
+            <option>Bakery Items</option>
+            <option>Packed Food</option>
+            <option>Fruits / Vegetables</option>
+          </select>
+
+          <label>Food Type</label>
+          <input type="radio" id="veg" name="food-type" value="veg"> Vegetarian
+          <input type="radio" id="nonveg" name="food-type" value="nonveg"> Non-Vegetarian
+
+          <label for="quantity">Quantity (how many people it can serve)</label>
+          <input type="number" id="quantity" name="quantity" min="1" required>
+
+          <label for="prepared">Preparation Date and Time</label>
+          <input type="datetime-local" id="prepared" name="prepared" required>
+
+          <label for="deadline">Safe Pickup Deadline</label>
+          <input type="datetime-local" id="deadline" name="deadline" required>
+
+          <label for="storage">Storage Information</label>
+          <textarea id="storage" name="storage" rows="3" placeholder="Example: Kept in covered containers at room temperature"></textarea>
+
+          <label for="pickup-location">Pickup Location</label>
+          <textarea id="pickup-location" name="pickup-location" rows="3" required></textarea>
+
+          <label for="food-photo">Food Photo</label>
+          <input type="file" id="food-photo" name="food-photo">
+
+          <button type="submit" class="button">Submit Donation</button>
+        </form>
+      </div>
+
+      <p class="note">
+        This form is only a design. The food details are not saved and the photo is not uploaded.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ NGO REGISTRATION (Washim) ============ -->
+  <section id="ngo">
+    <div class="container">
+      <h2 class="section-title">NGO Registration</h2>
+      <p>NGOs and food distribution groups can register here to receive food donations.</p>
+
+      <div class="form-box">
+        <form action="#ngo" method="post">
+
+          <label for="ngo-name">NGO Name</label>
+          <input type="text" id="ngo-name" name="ngo-name" required>
+
+          <label for="reg-number">Registration Number</label>
+          <input type="text" id="reg-number" name="reg-number">
+
+          <label for="person">Contact Person</label>
+          <input type="text" id="person" name="person" required>
+
+          <label for="ngo-phone">Phone Number</label>
+          <input type="tel" id="ngo-phone" name="ngo-phone" required>
+
+          <label for="ngo-email">Email</label>
+          <input type="email" id="ngo-email" name="ngo-email" required>
+
+          <label for="ngo-address">Address</label>
+          <textarea id="ngo-address" name="ngo-address" rows="4"></textarea>
+
+          <label for="area">Areas Covered for Food Collection</label>
+          <input type="text" id="area" name="area" placeholder="Example: Near Main Road, Bus Stand">
+
+          <label for="people">Number of People Served in a Day (approx.)</label>
+          <input type="number" id="people" name="people" min="1">
+
+          <label>Do you have a vehicle for pickup?</label>
+          <input type="radio" id="vehicle-yes" name="vehicle" value="yes"> Yes
+          <input type="radio" id="vehicle-no" name="vehicle" value="no"> No
+
+          <label for="ngo-about">About Your NGO</label>
+          <textarea id="ngo-about" name="ngo-about" rows="4" placeholder="Write a few lines about your work"></textarea>
+
+          <label for="ngo-password">Password</label>
+          <input type="password" id="ngo-password" name="ngo-password" required>
+
+          <button type="submit" class="button">Register NGO</button>
+        </form>
+      </div>
+
+      <p class="note">
+        This form is only a design. The data is not saved and the login does not work.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ SURPLUS FOOD LISTING (Lokesh) ============ -->
+  <section id="surplus" class="grey-section">
+    <div class="container">
+      <h2 class="section-title">Available Surplus Food</h2>
+      <p>These are food items that donors have listed. NGOs can send a pickup request.</p>
+
+      <p class="note">
+        Sample data: the food items shown below are examples made for the project.
+      </p>
+
+      <div class="row">
+        <div class="food-card">
+          <div class="picture">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+        <rect width="400" height="220" fill="#fff3e0"/>
+        <ellipse cx="200" cy="130" rx="130" ry="70" fill="#ffffff" stroke="#bdbdbd" stroke-width="4"/>
+        <ellipse cx="200" cy="115" rx="95" ry="48" fill="#ffb300"/>
+        <ellipse cx="200" cy="100" rx="70" ry="30" fill="#ffca28"/>
+        <circle cx="165" cy="95" r="7" fill="#43a047"/><circle cx="215" cy="85" r="7" fill="#43a047"/>
+        <circle cx="240" cy="105" r="6" fill="#e53935"/><circle cx="185" cy="115" r="6" fill="#e53935"/>
+        <circle cx="205" cy="100" r="6" fill="#8d6e63"/>
+        </svg>
+          </div>
+          <h3>Vegetable Biryani</h3>
+          <p><b>Type:</b> Vegetarian</p>
+          <p><b>Quantity:</b> 20 people</p>
+          <p><b>Prepared at:</b> 6:00 PM</p>
+          <p><b>Pickup before:</b> 9:00 PM</p>
+          <p><b>Location:</b> Sample Restaurant, Main Road</p>
+          <a class="button" href="#pickup">Request Pickup</a>
+        </div>
+        <div class="food-card">
+          <div class="picture">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+        <rect width="400" height="220" fill="#fffde7"/>
+        <circle cx="135" cy="115" r="75" fill="#e6c07b" stroke="#c49a4a" stroke-width="4"/>
+        <circle cx="150" cy="105" r="70" fill="#f0d08c" stroke="#c49a4a" stroke-width="4"/>
+        <circle cx="125" cy="95" r="5" fill="#c49a4a"/><circle cx="165" cy="125" r="5" fill="#c49a4a"/><circle cx="170" cy="90" r="5" fill="#c49a4a"/>
+        <ellipse cx="305" cy="120" rx="65" ry="40" fill="#ffffff" stroke="#bdbdbd" stroke-width="4"/>
+        <ellipse cx="305" cy="118" rx="52" ry="30" fill="#f9a825"/>
+        <ellipse cx="305" cy="112" rx="30" ry="12" fill="#fdd835"/>
+        </svg>
+          </div>
+          <h3>Chapati and Dal</h3>
+          <p><b>Type:</b> Vegetarian</p>
+          <p><b>Quantity:</b> 35 people</p>
+          <p><b>Prepared at:</b> 7:30 PM</p>
+          <p><b>Pickup before:</b> 10:00 PM</p>
+          <p><b>Location:</b> Sample College Hostel Mess</p>
+          <a class="button" href="#pickup">Request Pickup</a>
+        </div>
+        <div class="food-card">
+          <div class="picture">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+        <rect width="400" height="220" fill="#e8f5e9"/>
+        <ellipse cx="200" cy="130" rx="130" ry="70" fill="#ffffff" stroke="#bdbdbd" stroke-width="4"/>
+        <ellipse cx="200" cy="115" rx="95" ry="48" fill="#f5e6c8"/>
+        <ellipse cx="200" cy="100" rx="70" ry="30" fill="#fff3d6"/>
+        <circle cx="170" cy="95" r="7" fill="#e53935"/><circle cx="220" cy="90" r="7" fill="#43a047"/>
+        <circle cx="200" cy="110" r="7" fill="#fb8c00"/><circle cx="240" cy="108" r="6" fill="#43a047"/>
+        <circle cx="160" cy="115" r="6" fill="#43a047"/><circle cx="195" cy="85" r="6" fill="#8d6e63"/>
+        </svg>
+          </div>
+          <h3>Chicken Fried Rice</h3>
+          <p><b>Type:</b> Non-Vegetarian</p>
+          <p><b>Quantity:</b> 15 people</p>
+          <p><b>Prepared at:</b> 5:30 PM</p>
+          <p><b>Pickup before:</b> 8:30 PM</p>
+          <p><b>Location:</b> Sample Hotel, Bus Stand</p>
+          <a class="button" href="#pickup">Request Pickup</a>
+        </div>
+        <div class="food-card">
+          <div class="picture">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+        <rect width="400" height="220" fill="#efebe9"/>
+        <rect x="90" y="85" width="170" height="85" rx="40" fill="#c68642" stroke="#8d5a2b" stroke-width="4"/>
+        <path d="M120 95 l15 25 M160 92 l15 25 M200 92 l15 25" stroke="#e0a96d" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="300" cy="140" r="38" fill="#d9964f" stroke="#8d5a2b" stroke-width="4"/>
+        <circle cx="300" cy="125" r="8" fill="#e8b980"/>
+        <circle cx="330" cy="95" r="26" fill="#d9964f" stroke="#8d5a2b" stroke-width="4"/>
+        </svg>
+          </div>
+          <h3>Bread and Buns</h3>
+          <p><b>Type:</b> Vegetarian</p>
+          <p><b>Quantity:</b> 40 pieces</p>
+          <p><b>Prepared at:</b> 4:00 PM</p>
+          <p><b>Pickup before:</b> Tomorrow 10:00 AM</p>
+          <p><b>Location:</b> Sample Bakery, Market Area</p>
+          <a class="button" href="#pickup">Request Pickup</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PICKUP REQUEST (Sahil) ============ -->
+  <section id="pickup">
+    <div class="container">
+      <h2 class="section-title">Food Pickup Request</h2>
+      <p>NGOs can use this form to request pickup of food listed in the Surplus Food section.</p>
+
+      <div class="form-box">
+        <form action="#pickup" method="post">
+
+          <label for="req-ngo">NGO Name</label>
+          <input type="text" id="req-ngo" name="req-ngo" required>
+
+          <label for="req-person">Person Who Will Collect the Food</label>
+          <input type="text" id="req-person" name="req-person" required>
+
+          <label for="req-phone">Phone Number</label>
+          <input type="tel" id="req-phone" name="req-phone" required>
+
+          <label for="req-food">Select Food</label>
+          <select id="req-food" name="req-food">
+            <option>Vegetable Biryani - Sample Restaurant</option>
+            <option>Chapati and Dal - Sample College Hostel Mess</option>
+            <option>Chicken Fried Rice - Sample Hotel</option>
+            <option>Bread and Buns - Sample Bakery</option>
+          </select>
+
+          <label for="req-time">Expected Pickup Time</label>
+          <input type="time" id="req-time" name="req-time" required>
+
+          <label for="req-vehicle">Vehicle Available</label>
+          <select id="req-vehicle" name="req-vehicle">
+            <option>Yes - Two wheeler</option>
+            <option>Yes - Four wheeler</option>
+            <option>No - Need help with transport</option>
+          </select>
+
+          <label for="req-message">Message for the Donor</label>
+          <textarea id="req-message" name="req-message" rows="4"></textarea>
+
+          <button type="submit" class="button">Send Request</button>
+        </form>
+      </div>
+
+      <p class="note">
+        This form is only a design. The request is not sent to any donor.
+        See the <a href="#tracking">Tracking</a> section to see how a request would look.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ DONATION TRACKING (Sahil) ============ -->
+  <section id="tracking" class="grey-section">
+    <div class="container">
+      <h2 class="section-title">Donation Tracking</h2>
+      <p>This section shows the status of food donations from start to end.</p>
+
+      <p class="note">Sample data: the names and details below are examples only.</p>
+
+      <h2>Status Stages</h2>
+      <p>
+        <span class="status listed">Listed</span>
+        <span class="status requested">Requested</span>
+        <span class="status approved">Approved</span>
+        <span class="status collected">Collected</span>
+        <span class="status delivered">Delivered</span>
+        <span class="status expired">Expired</span>
+      </p>
+
+      <h2>Donation Records</h2>
+      <table>
+        <tr>
+          <th>ID</th>
+          <th>Food</th>
+          <th>Donor</th>
+          <th>NGO</th>
+          <th>Status</th>
+        </tr>
+        <tr>
+          <td>001</td>
+          <td>Vegetable Biryani</td>
+          <td>Sample Restaurant</td>
+          <td>Sample NGO 1</td>
+          <td><span class="status delivered">Delivered</span></td>
+        </tr>
+        <tr>
+          <td>002</td>
+          <td>Chapati and Dal</td>
+          <td>Sample College Hostel</td>
+          <td>Sample NGO 2</td>
+          <td><span class="status collected">Collected</span></td>
+        </tr>
+        <tr>
+          <td>003</td>
+          <td>Chicken Fried Rice</td>
+          <td>Sample Hotel</td>
+          <td>Sample NGO 1</td>
+          <td><span class="status approved">Approved</span></td>
+        </tr>
+        <tr>
+          <td>004</td>
+          <td>Bread and Buns</td>
+          <td>Sample Bakery</td>
+          <td>-</td>
+          <td><span class="status listed">Listed</span></td>
+        </tr>
+        <tr>
+          <td>005</td>
+          <td>Fried Rice</td>
+          <td>Sample Canteen</td>
+          <td>-</td>
+          <td><span class="status expired">Expired</span></td>
+        </tr>
+      </table>
+
+      <p class="note">
+        In a real website the status would change automatically. In our HTML and CSS
+        prototype we are only showing how the tracking section would look.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ FOOD SAFETY (Whole team) ============ -->
+  <section id="safety">
+    <div class="container">
+      <h2 class="section-title">Food Safety Guidelines</h2>
+      <p>
+        Food safety is very important in food donation. Donors and NGOs should follow these
+        basic rules so that nobody falls sick.
+      </p>
+
+      <p class="note">
+        These are simple points for our student project. Before using them in real life,
+        they should be checked with the official FSSAI guidelines and a food safety expert.
+      </p>
+
+      <h2>For Donors</h2>
+      <ul>
+        <li>Donate only fresh and properly cooked food.</li>
+        <li>Write the correct preparation time and pickup deadline.</li>
+        <li>Keep the food in clean and covered containers.</li>
+        <li>Mention if the food has nuts, milk or other things people may be allergic to.</li>
+        <li>Do not donate food that is spoiled, half eaten or kept for a long time.</li>
+      </ul>
+
+      <h2>For NGOs</h2>
+      <ul>
+        <li>Collect the food before the pickup deadline.</li>
+        <li>Use clean vehicles and containers for carrying food.</li>
+        <li>Check the smell and look of the food before giving it to people.</li>
+        <li>Give the food to people as soon as possible.</li>
+      </ul>
+
+      <h2>Food Donation Instructions</h2>
+      <ol class="steps">
+        <li>Fill the donation form with correct details.</li>
+        <li>Keep the food ready and covered at the pickup place.</li>
+        <li>Hand over the food to the NGO person after approval.</li>
+        <li>Check the status in the tracking section.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT (Whole team) ============ -->
+  <section id="contact" class="grey-section">
+    <div class="container">
+      <h2 class="section-title">Contact Us</h2>
+      <p>If you have any question or suggestion about FoodBridge, you can send us a message.</p>
+
+      <div class="form-box">
+        <form action="#contact" method="post">
+
+          <label for="contact-name">Your Name</label>
+          <input type="text" id="contact-name" name="contact-name" required>
+
+          <label for="contact-email">Your Email</label>
+          <input type="email" id="contact-email" name="contact-email" required>
+
+          <label for="contact-subject">Subject</label>
+          <select id="contact-subject" name="contact-subject">
+            <option>I want to donate food</option>
+            <option>I represent an NGO</option>
+            <option>Suggestion</option>
+            <option>Other</option>
+          </select>
+
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" name="contact-message" rows="5" required></textarea>
+
+          <button type="submit" class="button">Send Message</button>
+        </form>
+      </div>
+
+      <p class="note">
+        This form is only a design. The message is not sent anywhere.
+      </p>
+
+      <h2>Project Details</h2>
+      <p>Project: FoodBridge - Food Waste and Donation Management System</p>
+      <p>Department: CSE (First Year B.Tech) - OJT Project</p>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <div class="footer">
+    <p>FoodBridge - OJT Project (HTML and CSS prototype)</p>
+    <p>Forms do not save data and all food details are sample data.</p>
+    <p><a href="#home" style="color:white;">Back to top</a></p>
+  </div>
+
+</body>
+</html>
